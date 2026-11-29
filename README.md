@@ -2,34 +2,35 @@
 
 ## Hi, I'm Umut 👋
 
-I enjoy Godot and Linux, and I build and ship ideas with AI coding tools.
+I'm a developer interested in Linux and game development.
+I enjoy building practical projects, exploring new technologies,
+and turning ideas into working software.
 
-### 💪 Comfortable with
+### 🛠️ Areas of Interest
+- Game Development — Godot, GDScript
+- Linux — Ubuntu, customization, terminal
+- AI-Assisted Development — Antigravity, Codex, Cursor
 
-![Godot](https://img.shields.io/badge/Godot-0B1D33?style=flat&logo=godotengine&logoColor=4FD1C5)
-![Linux](https://img.shields.io/badge/Linux-0B1D33?style=flat&logo=linux&logoColor=4FD1C5)
+### 🎮 Game Development
 
-### 🎮 Games
-
-| Project | What it is | My role |
+| Project | Description | Role |
 |---|---|---|
-| [**Tost-Flip**](https://github.com/umutships/Tost-Flip-Version-2) | A game made with Godot | Team lead (team of 4), main developer |
+| Tost Flip | A 2D physics-based game with multiple gameplay modes | Team lead & primary developer (4-person team) |
 
-### 🤖 Built with AI tools (Antigravity, Codex, Cursor)
+### 🚀 Selected Projects
 
-| Project | What it is |
+| Project | Description |
 |---|---|
-| [**klu-shell**](https://github.com/umutships/klu-shell) · [live](https://klu-shell.pages.dev/) | Interactive Linux terminal and Git learning simulator |
-| [**qrcard**](https://github.com/umutships/qrcard) · [live](https://qrcard-eight.vercel.app) | QR code generator for contact cards (VCF) |
-| [**GEODurak**](https://github.com/umutships/GEODurak) | Real-time taxi stand and queue management with geofencing |
+| KLU Shell | Interactive Linux terminal and Git learning simulator |
+| QRCard | Digital business card and vCard QR generator |
+| GEODurak | Real-time taxi stand and queue management system |
 
-### 🐧 Linux
+### 🐧 Linux & Customization
 
-| Project | What it is |
+| Project | Description |
 |---|---|
-| [**SpiderVerse-Ubuntu**](https://github.com/umutships/SpiderVerse-Ubuntu) | Spider-Verse inspired Ubuntu setup |
-| [**dotfiles**](https://github.com/umutships/dotfiles) | Fastfetch setup with octopus ASCII art and a deep-sea theme 🦑 |
+| SpiderVerse-Ubuntu | Spider-Verse-inspired Ubuntu customization |
+| dotfiles | Personalized Linux configuration and terminal setup |
 
-### 📫 Find me
-
-[LinkedIn](https://www.linkedin.com/in/umut-yavuz-bst/)
+### 📫 Connect
+[LinkedIn](YOUR_LINK)
