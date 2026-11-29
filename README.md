@@ -28,6 +28,7 @@ I enjoy Godot and Linux, and I build and ship ideas with AI coding tools.
 | Project | What it is |
 |---|---|
 | [**SpiderVerse-Ubuntu**](https://github.com/umutships/SpiderVerse-Ubuntu) | Spider-Verse inspired Ubuntu setup |
+| [**dotfiles**](https://github.com/umutships/dotfiles) | Fastfetch setup with octopus ASCII art and a deep-sea theme 🦑 |
 
 ### 📫 Find me
 
