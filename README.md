@@ -9,16 +9,24 @@ I enjoy Godot and Linux, and I build and ship ideas with AI coding tools.
 ![Godot](https://img.shields.io/badge/Godot-0B1D33?style=flat&logo=godotengine&logoColor=4FD1C5)
 ![Linux](https://img.shields.io/badge/Linux-0B1D33?style=flat&logo=linux&logoColor=4FD1C5)
 
-### 🤖 Building with AI
+### 🎮 Games
 
-I use Antigravity, Codex and Cursor to build web and mobile projects, and I'm learning along the way.
+| Project | What it is | My role |
+|---|---|---|
+| [**Tost-Flip**](https://github.com/umutships/Tost-Flip-Version-2) | A game made with Godot | Team lead (team of 4), main developer |
 
-### 🚢 Featured projects
+### 🤖 Built with AI tools (Antigravity, Codex, Cursor)
 
 | Project | What it is |
 |---|---|
 | [**klu-shell**](https://github.com/umutships/klu-shell) · [live](https://klu-shell.pages.dev/) | Interactive Linux terminal and Git learning simulator |
+| [**qrcard**](https://github.com/umutships/qrcard) · [live](https://qrcard-eight.vercel.app) | QR code generator for contact cards (VCF) |
 | [**GEODurak**](https://github.com/umutships/GEODurak) | Real-time taxi stand and queue management with geofencing |
+
+### 🐧 Linux
+
+| Project | What it is |
+|---|---|
 | [**SpiderVerse-Ubuntu**](https://github.com/umutships/SpiderVerse-Ubuntu) | Spider-Verse inspired Ubuntu setup |
 
 ### 📫 Find me
