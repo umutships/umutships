@@ -19,8 +19,6 @@ and turning ideas into working software.
 
 ### 🚀 Selected Projects
 
-Built with AI coding tools.
-
 | Project | Description |
 |---|---|
 | [**KLU Shell**](https://github.com/umutships/klu-shell) · [live](https://klu-shell.pages.dev/) | Interactive Linux terminal and Git learning simulator |
@@ -32,7 +30,7 @@ Built with AI coding tools.
 | Project | Description |
 |---|---|
 | [**SpiderVerse-Ubuntu**](https://github.com/umutships/SpiderVerse-Ubuntu) | Spider-Verse-inspired Ubuntu customization |
-| [**dotfiles**](https://github.com/umutships/dotfiles) | Personalized Linux configuration and terminal setup |
+| [**dotfiles**](https://github.com/umutships/dotfiles) | Personalized Linux configuration and terminal setup 🦑|
 
 ### 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/umut-yavuz-bst/)
