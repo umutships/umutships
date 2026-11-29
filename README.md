@@ -2,9 +2,9 @@
 
 ## Hi, I'm Umut 👋
 
-I'm a developer interested in Linux and game development.
-I enjoy building practical projects, exploring new technologies,
-and turning ideas into working software.
+I'm an Information Systems and Technologies student at Trakya University with a strong interest in Linux, game development, and AI.
+
+I build and experiment with software projects, explore emerging technologies, and enjoy turning ideas into practical solutions.
 
 ### 🛠️ Areas of Interest
 - Game Development: Godot, GDScript
